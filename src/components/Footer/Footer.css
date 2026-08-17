@@ -1,0 +1,13 @@
+.footer {
+  margin-top: 171px;
+  padding-bottom: 24px;
+  display: flex;
+  justify-content: space-between;
+  font-weight: 500;
+}
+
+@media (max-width: 600px) {
+  .footer {
+    margin-top: 80px;
+  }
+}

@@ -1,0 +1,11 @@
+.main {
+}
+
+.main__items {
+  margin-top: 2.5rem;
+}
+
+.main__items-title {
+  font-weight: 700;
+  font-size: 1.25rem;
+}
