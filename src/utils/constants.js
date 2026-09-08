@@ -13,4 +13,4 @@ export const defaultClothingItems = [
 // Used when the user denies/lacks geolocation: Manhattan, New York City.
 export const coordinates = { latitude: 40.7831, longitude: -73.9712 };
 
-export const APIkey = import.meta.env.VITE_WEATHER_API_KEY;
+export const API_KEY = import.meta.env.VITE_WEATHER_API_KEY;

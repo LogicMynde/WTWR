@@ -1,4 +1,4 @@
-import { coordinates, APIkey } from "./constants.js";
+import { coordinates, API_KEY } from "./constants.js";
 
 const BASE_URL = "https://api.openweathermap.org/data/2.5/weather";
 
@@ -52,7 +52,7 @@ function getCoordinates() {
 }
 
 class WeatherAPI {
-  constructor({ apiKey = APIkey, units = "imperial" } = {}) {
+  constructor({ apiKey = API_KEY, units = "imperial" } = {}) {
     if (!apiKey) {
       throw new Error(
         "Missing OpenWeather API key. Set VITE_WEATHER_API_KEY in .env",
